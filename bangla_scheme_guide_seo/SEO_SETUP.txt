@@ -1,0 +1,14 @@
+SEO IMPLEMENTED
+- Homepage title, meta description, robots directive, Open Graph and Twitter metadata
+- Crawlable individual HTML pages for each scheme
+- Individual page titles, descriptions and structured data
+- Internal links from homepage to scheme pages
+- robots.txt
+
+REQUIRED AFTER PUBLISHING
+1. Replace/add canonical URLs using the final public domain on the homepage and every scheme page.
+2. Generate sitemap.xml with the final absolute domain URLs and add its URL to robots.txt.
+3. Verify the site in Google Search Console and submit sitemap.xml.
+4. Check indexing and mobile usability.
+
+No SEO implementation can guarantee a Google ranking. Search visibility depends on content quality, competition, crawlability and other factors.

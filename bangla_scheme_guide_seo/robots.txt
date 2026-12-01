@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Add the Sitemap: directive after the final public website URL is chosen.
